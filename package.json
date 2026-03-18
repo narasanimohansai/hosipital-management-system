@@ -1,0 +1,12 @@
+{
+  "name": "hospital-management-system",
+  "private": true,
+  "workspaces": [
+    "hospital-app",
+    "hospital-server"
+  ],
+  "scripts": {
+    "build": "cd hospital-app && npm run build",
+    "dev": "cd hospital-app && npm run dev"
+  }
+}
